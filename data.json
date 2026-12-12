@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:43:21+09:00",
+ "updatedAt": "2026-12-12T20:45:23+09:00",
  "source": "Yahoo Finance (yfinance)",
  "indices": [
   {
@@ -402,15 +402,11 @@
    "name": "日経平均",
    "group": "INDEX",
    "currency": "JPY",
-   "price": 59814.04,
-   "prevClose": 59354.99,
-   "change": 459.05,
-   "changePct": 0.77,
+   "price": 57564.61,
+   "prevClose": 59814.04,
+   "change": -2249.43,
+   "changePct": -3.76,
    "last5": [
-    {
-     "date": "12-04",
-     "pct": -2.7
-    },
     {
      "date": "12-07",
      "pct": -0.54
@@ -426,12 +422,15 @@
     {
      "date": "12-10",
      "pct": 0.77
+    },
+    {
+     "date": "12-11",
+     "pct": -3.76
     }
    ],
    "chart": {
     "line3m": {
      "dates": [
-      "2026-09-07",
       "2026-09-08",
       "2026-09-09",
       "2026-09-10",
@@ -493,10 +492,10 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "closes": [
-      66399.84,
       65269.33,
       65142.78,
       65270.95,
@@ -558,17 +557,11 @@
       59623.36,
       60012.33,
       59354.99,
-      59814.04
+      59814.04,
+      57564.61
      ]
     },
     "ohlc1m": [
-     {
-      "d": "11-11",
-      "o": 60525.3,
-      "h": 61390.79,
-      "l": 60318.08,
-      "c": 61248.59
-     },
      {
       "d": "11-12",
       "o": 61475.11,
@@ -708,16 +701,16 @@
       "h": 60446.61,
       "l": 59214.55,
       "c": 59814.04
+     },
+     {
+      "d": "12-11",
+      "o": 58816.42,
+      "h": 58869.91,
+      "l": 57559.83,
+      "c": 57564.61
      }
     ],
     "ohlc2w": [
-     {
-      "d": "11-27",
-      "o": 57669.79,
-      "h": 58738.02,
-      "l": 57447.16,
-      "c": 58711.11
-     },
      {
       "d": "11-30",
       "o": 59289.52,
@@ -780,14 +773,21 @@
       "h": 60446.61,
       "l": 59214.55,
       "c": 59814.04
+     },
+     {
+      "d": "12-11",
+      "o": 58816.42,
+      "h": 58869.91,
+      "l": 57559.83,
+      "c": 57564.61
      }
     ]
    },
    "periods": {
-    "1w": -2.91,
-    "1m": -1.07,
-    "3m": -8.01,
-    "6m": -6.86
+    "1w": -3.97,
+    "1m": -6.01,
+    "3m": -13.31,
+    "6m": -10.36
    },
    "links": {},
    "pin": false
@@ -797,10 +797,10 @@
    "name": "日経225先物",
    "group": "INDEX",
    "currency": "USD",
-   "price": 58700.0,
+   "price": 56815.0,
    "prevClose": 58170.0,
-   "change": 530.0,
-   "changePct": 0.91,
+   "change": -1355.0,
+   "changePct": -2.33,
    "last5": [
     {
      "date": "12-07",
@@ -820,7 +820,7 @@
     },
     {
      "date": "12-11",
-     "pct": 0.91
+     "pct": -2.33
     }
    ],
    "chart": {
@@ -953,7 +953,7 @@
       59620.0,
       60400.0,
       58170.0,
-      58700.0
+      56815.0
      ]
     },
     "ohlc1m": [
@@ -1099,10 +1099,10 @@
      },
      {
       "d": "12-11",
-      "o": 58140.0,
-      "h": 58795.0,
-      "l": 57315.0,
-      "c": 58700.0
+      "o": 56815.0,
+      "h": 56815.0,
+      "l": 56815.0,
+      "c": 56815.0
      }
     ],
     "ohlc2w": [
@@ -1171,18 +1171,18 @@
      },
      {
       "d": "12-11",
-      "o": 58140.0,
-      "h": 58795.0,
-      "l": 57315.0,
-      "c": 58700.0
+      "o": 56815.0,
+      "h": 56815.0,
+      "l": 56815.0,
+      "c": 56815.0
      }
     ]
    },
    "periods": {
-    "1w": -2.41,
-    "1m": -5.15,
-    "3m": -7.05,
-    "6m": -11.43
+    "1w": -5.54,
+    "1m": -8.19,
+    "3m": -10.04,
+    "6m": -15.27
    },
    "links": {},
    "pin": false
@@ -2775,7 +2775,7 @@
    "valuation": {
     "per": 32.94,
     "pbr": 3.15,
-    "dividendYield": 0.98
+    "dividendYield": 0.99
    },
    "financials": {
     "years": [
@@ -3217,7 +3217,7 @@
    "valuation": {
     "per": 12.97,
     "pbr": 1.57,
-    "dividendYield": 2.16
+    "dividendYield": 2.17
    },
    "financials": {
     "years": [
@@ -3662,7 +3662,7 @@
    "valuation": {
     "per": 45.83,
     "pbr": 5.21,
-    "dividendYield": 0.48
+    "dividendYield": 0.49
    },
    "financials": {
     "years": [
@@ -4104,7 +4104,7 @@
    "valuation": {
     "per": 15.3,
     "pbr": 1.43,
-    "dividendYield": 3.09
+    "dividendYield": 3.07
    },
    "financials": {
     "years": [
@@ -4541,9 +4541,9 @@
     "google": "https://www.google.com/finance/quote/6432:TYO?hl=ja"
    },
    "valuation": {
-    "per": 11.21,
+    "per": 10.55,
     "pbr": 1.56,
-    "dividendYield": 1.54
+    "dividendYield": 1.64
    },
    "financials": {
     "years": [
@@ -4981,7 +4981,7 @@
    "valuation": {
     "per": 7.9,
     "pbr": 1.12,
-    "dividendYield": 2.4
+    "dividendYield": 2.42
    },
    "financials": {
     "years": [
@@ -5424,9 +5424,9 @@
     "google": "https://www.google.com/finance/quote/8058:TYO?hl=ja"
    },
    "valuation": {
-    "per": 18.43,
+    "per": 17.96,
     "pbr": 1.93,
-    "dividendYield": 2.39
+    "dividendYield": 2.45
    },
    "financials": {
     "years": [
@@ -5861,9 +5861,9 @@
     "google": "https://www.google.com/finance/quote/7203:TYO?hl=ja"
    },
    "valuation": {
-    "per": 9.77,
+    "per": 9.75,
     "pbr": 1.06,
-    "dividendYield": 2.96
+    "dividendYield": 2.97
    },
    "financials": {
     "years": [
@@ -6743,7 +6743,7 @@
    "valuation": {
     "per": null,
     "pbr": 0.58,
-    "dividendYield": 3.84
+    "dividendYield": 3.89
    },
    "financials": {
     "years": [
@@ -7186,7 +7186,7 @@
    "valuation": {
     "per": 56.78,
     "pbr": 2.46,
-    "dividendYield": 1.2
+    "dividendYield": 1.27
    },
    "financials": {
     "years": [
@@ -7622,9 +7622,9 @@
     "google": "https://www.google.com/finance/quote/6702:TYO?hl=ja"
    },
    "valuation": {
-    "per": 26.28,
+    "per": 25.69,
     "pbr": 3.34,
-    "dividendYield": 1.48
+    "dividendYield": 1.52
    },
    "financials": {
     "years": [
@@ -8060,9 +8060,9 @@
     "google": "https://www.google.com/finance/quote/5965:TYO?hl=ja"
    },
    "valuation": {
-    "per": 3.2,
+    "per": 3.19,
     "pbr": 0.52,
-    "dividendYield": 3.47
+    "dividendYield": 3.48
    },
    "financials": {
     "years": [
@@ -8503,7 +8503,7 @@
    "valuation": {
     "per": 21.92,
     "pbr": 6.83,
-    "dividendYield": 1.55
+    "dividendYield": 1.59
    },
    "financials": {
     "years": [
@@ -8938,9 +8938,9 @@
     "google": "https://www.google.com/finance/quote/7974:TYO?hl=ja"
    },
    "valuation": {
-    "per": 23.49,
+    "per": 22.76,
     "pbr": 3.39,
-    "dividendYield": 2.8
+    "dividendYield": 2.89
    },
    "financials": {
     "years": [
@@ -9378,9 +9378,9 @@
     "google": "https://www.google.com/finance/quote/6758:TYO?hl=ja"
    },
    "valuation": {
-    "per": 19.51,
+    "per": 19.38,
     "pbr": 2.79,
-    "dividendYield": 0.85
+    "dividendYield": 0.86
    },
    "financials": {
     "years": [
@@ -9820,9 +9820,9 @@
     "google": "https://www.google.com/finance/quote/8729:TYO?hl=ja"
    },
    "valuation": {
-    "per": 9.84,
+    "per": 9.76,
     "pbr": 1.12,
-    "dividendYield": 5.62
+    "dividendYield": 5.67
    },
    "financials": {
     "years": [
@@ -10262,9 +10262,9 @@
     "google": "https://www.google.com/finance/quote/9434:TYO?hl=ja"
    },
    "valuation": {
-    "per": 20.8,
+    "per": 21.05,
     "pbr": 3.76,
-    "dividendYield": 3.6
+    "dividendYield": 3.56
    },
    "financials": {
     "years": [
@@ -10706,9 +10706,9 @@
     "google": "https://www.google.com/finance/quote/8267:TYO?hl=ja"
    },
    "valuation": {
-    "per": 35.19,
+    "per": 36.17,
     "pbr": 2.6,
-    "dividendYield": 1.26
+    "dividendYield": 1.22
    },
    "financials": {
     "years": [
@@ -11145,7 +11145,7 @@
    "valuation": {
     "per": 9.71,
     "pbr": 0.6,
-    "dividendYield": 3.51
+    "dividendYield": 3.58
    },
    "financials": {
     "years": [
@@ -11584,7 +11584,7 @@
    "valuation": {
     "per": null,
     "pbr": 2.08,
-    "dividendYield": 2.65
+    "dividendYield": 2.69
    },
    "financials": {
     "years": [
@@ -12025,9 +12025,9 @@
     "google": "https://www.google.com/finance/quote/3923:TYO?hl=ja"
    },
    "valuation": {
-    "per": 12.58,
+    "per": 13.29,
     "pbr": 7.18,
-    "dividendYield": 0.85
+    "dividendYield": 0.88
    },
    "financials": {
     "years": [
@@ -12469,9 +12469,9 @@
     "google": "https://www.google.com/finance/quote/4901:TYO?hl=ja"
    },
    "valuation": {
-    "per": 18.04,
+    "per": 17.61,
     "pbr": 1.2,
-    "dividendYield": 1.91
+    "dividendYield": 1.96
    },
    "financials": {
     "years": [
@@ -13350,7 +13350,7 @@
    "valuation": {
     "per": 14.22,
     "pbr": 1.01,
-    "dividendYield": 3.73
+    "dividendYield": 3.81
    },
    "financials": {
     "years": [
@@ -13793,7 +13793,7 @@
    "valuation": {
     "per": 18.42,
     "pbr": 0.91,
-    "dividendYield": 4.09
+    "dividendYield": 4.13
    },
    "financials": {
     "years": [
@@ -14231,7 +14231,7 @@
    "valuation": {
     "per": 10.75,
     "pbr": 2.14,
-    "dividendYield": 4.65
+    "dividendYield": 4.7
    },
    "financials": {
     "years": [
@@ -14669,7 +14669,7 @@
    "valuation": {
     "per": 21.46,
     "pbr": 0.77,
-    "dividendYield": 5.06
+    "dividendYield": 5.05
    },
    "financials": {
     "years": [
@@ -15106,7 +15106,7 @@
    "valuation": {
     "per": 9.84,
     "pbr": 1.05,
-    "dividendYield": 5.0
+    "dividendYield": 5.17
    },
    "financials": {
     "years": [
@@ -15549,7 +15549,7 @@
    "valuation": {
     "per": 15.59,
     "pbr": 2.29,
-    "dividendYield": 2.22
+    "dividendYield": 2.24
    },
    "financials": {
     "years": [
@@ -15987,7 +15987,7 @@
    "valuation": {
     "per": 5.85,
     "pbr": 1.33,
-    "dividendYield": 3.93
+    "dividendYield": 4.06
    },
    "financials": {
     "years": [
@@ -16427,9 +16427,9 @@
     "google": "https://www.google.com/finance/quote/8031:TYO?hl=ja"
    },
    "valuation": {
-    "per": 13.47,
+    "per": 13.13,
     "pbr": 1.43,
-    "dividendYield": 2.79
+    "dividendYield": 2.86
    },
    "financials": {
     "years": [
@@ -16866,7 +16866,7 @@
    "valuation": {
     "per": 5.95,
     "pbr": 1.51,
-    "dividendYield": 2.84
+    "dividendYield": 3.1
    },
    "financials": {
     "years": [
@@ -17309,7 +17309,7 @@
    "valuation": {
     "per": 20.55,
     "pbr": 4.74,
-    "dividendYield": 0.69
+    "dividendYield": 0.74
    },
    "financials": {
     "years": [
@@ -17751,7 +17751,7 @@
    "valuation": {
     "per": 7.71,
     "pbr": 0.78,
-    "dividendYield": 3.26
+    "dividendYield": 3.33
    },
    "financials": {
     "years": [
@@ -18194,7 +18194,7 @@
    "valuation": {
     "per": 41.8,
     "pbr": 1.92,
-    "dividendYield": 1.51
+    "dividendYield": 1.53
    },
    "financials": {
     "years": [
@@ -18542,9 +18542,9 @@
      },
      {
       "d": "12-11",
-      "o": 341.13,
+      "o": 341.42,
       "h": 342.35,
-      "l": 338.17,
+      "l": 338.15,
       "c": 338.65
      }
     ],
@@ -18614,9 +18614,9 @@
      },
      {
       "d": "12-11",
-      "o": 341.13,
+      "o": 341.42,
       "h": 342.35,
-      "l": 338.17,
+      "l": 338.15,
       "c": 338.65
      }
     ]
@@ -18984,7 +18984,7 @@
      },
      {
       "d": "12-11",
-      "o": 436.36,
+      "o": 436.99,
       "h": 443.25,
       "l": 435.7,
       "c": 439.91
@@ -19056,7 +19056,7 @@
      },
      {
       "d": "12-11",
-      "o": 436.36,
+      "o": 436.99,
       "h": 443.25,
       "l": 435.7,
       "c": 439.91
@@ -19857,7 +19857,7 @@
      },
      {
       "d": "12-11",
-      "o": 251.0,
+      "o": 251.09,
       "h": 255.9,
       "l": 250.6,
       "c": 252.39
@@ -19929,7 +19929,7 @@
      },
      {
       "d": "12-11",
-      "o": 251.0,
+      "o": 251.09,
       "h": 255.9,
       "l": 250.6,
       "c": 252.39
@@ -20735,7 +20735,7 @@
      },
      {
       "d": "12-11",
-      "o": 125.33,
+      "o": 125.35,
       "h": 128.92,
       "l": 123.88,
       "c": 127.53
@@ -20807,7 +20807,7 @@
      },
      {
       "d": "12-11",
-      "o": 125.33,
+      "o": 125.35,
       "h": 128.92,
       "l": 123.88,
       "c": 127.53
@@ -20828,7 +20828,7 @@
    "valuation": {
     "per": 13.7,
     "pbr": 11.51,
-    "dividendYield": 0.8
+    "dividendYield": 0.78
    },
    "financials": {
     "years": [
@@ -21177,8 +21177,8 @@
      },
      {
       "d": "12-11",
-      "o": 138.66,
-      "h": 145.93,
+      "o": 138.67,
+      "h": 146.9,
       "l": 136.6,
       "c": 144.76
      }
@@ -21249,8 +21249,8 @@
      },
      {
       "d": "12-11",
-      "o": 138.66,
-      "h": 145.93,
+      "o": 138.67,
+      "h": 146.9,
       "l": 136.6,
       "c": 144.76
      }
@@ -22053,7 +22053,7 @@
      {
       "d": "12-11",
       "o": 12.7,
-      "h": 13.04,
+      "h": 13.05,
       "l": 12.53,
       "c": 12.74
      }
@@ -22125,7 +22125,7 @@
      {
       "d": "12-11",
       "o": 12.7,
-      "h": 13.04,
+      "h": 13.05,
       "l": 12.53,
       "c": 12.74
      }
@@ -22492,7 +22492,7 @@
      {
       "d": "12-11",
       "o": 72.24,
-      "h": 74.16,
+      "h": 74.17,
       "l": 70.79,
       "c": 71.58
      }
@@ -22564,7 +22564,7 @@
      {
       "d": "12-11",
       "o": 72.24,
-      "h": 74.16,
+      "h": 74.17,
       "l": 70.79,
       "c": 71.58
      }
@@ -22930,7 +22930,7 @@
      {
       "d": "12-11",
       "o": 29.59,
-      "h": 29.74,
+      "h": 29.79,
       "l": 27.85,
       "c": 29.0
      }
@@ -23002,7 +23002,7 @@
      {
       "d": "12-11",
       "o": 29.59,
-      "h": 29.74,
+      "h": 29.79,
       "l": 27.85,
       "c": 29.0
      }
@@ -23372,7 +23372,7 @@
       "d": "12-11",
       "o": 94.93,
       "h": 95.65,
-      "l": 94.14,
+      "l": 94.13,
       "c": 94.18
      }
     ],
@@ -23444,7 +23444,7 @@
       "d": "12-11",
       "o": 94.93,
       "h": 95.65,
-      "l": 94.14,
+      "l": 94.13,
       "c": 94.18
      }
     ]
@@ -23463,7 +23463,7 @@
    "valuation": {
     "per": 27.62,
     "pbr": 10.84,
-    "dividendYield": 2.23
+    "dividendYield": 2.25
    },
    "financials": {
     "years": [
@@ -23812,8 +23812,8 @@
      },
      {
       "d": "12-11",
-      "o": 667.14,
-      "h": 687.93,
+      "o": 668.05,
+      "h": 688.0,
       "l": 660.53,
       "c": 687.34
      }
@@ -23884,8 +23884,8 @@
      },
      {
       "d": "12-11",
-      "o": 667.14,
-      "h": 687.93,
+      "o": 668.05,
+      "h": 688.0,
       "l": 660.53,
       "c": 687.34
      }
@@ -23903,9 +23903,9 @@
     "google": "https://www.google.com/finance/quote/META:NASDAQ?hl=ja"
    },
    "valuation": {
-    "per": 22.68,
+    "per": 23.45,
     "pbr": 6.45,
-    "dividendYield": 0.32
+    "dividendYield": 0.31
    },
    "financials": {
     "years": [
@@ -24255,8 +24255,8 @@
      {
       "d": "12-11",
       "o": 341.48,
-      "h": 349.0,
-      "l": 308.57,
+      "h": 350.0,
+      "l": 303.64,
       "c": 309.43
      }
     ],
@@ -24327,8 +24327,8 @@
      {
       "d": "12-11",
       "o": 341.48,
-      "h": 349.0,
-      "l": 308.57,
+      "h": 350.0,
+      "l": 303.64,
       "c": 309.43
      }
     ]
@@ -25522,7 +25522,7 @@
      {
       "d": "12-11",
       "o": 82.41,
-      "h": 83.41,
+      "h": 83.42,
       "l": 82.29,
       "c": 82.69
      }
@@ -25594,7 +25594,7 @@
      {
       "d": "12-11",
       "o": 82.41,
-      "h": 83.41,
+      "h": 83.42,
       "l": 82.29,
       "c": 82.69
      }
